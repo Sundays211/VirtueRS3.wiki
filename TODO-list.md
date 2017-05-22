@@ -1,3 +1,4 @@
 * Messages/chat module - for sending broadcasts, game messages, etc
 * Check & fix pathfinder
 * Check animation system - it could be delaying players longer than it should. Also check the "walkable" logic
+* Fix ` Tried to load var_player 3484 which does not exist!` errors on login
