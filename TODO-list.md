@@ -7,3 +7,4 @@
 * Migrate some hard-coded equipment functionality into the script system
 * Investigate using commonjs to "require" engine APIs
 * Use Javascript promises to simplify the dialog system
+* Add non-engine method to set & get variables (e.g. A module which exports only one function to get/set a var)
