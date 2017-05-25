@@ -6,3 +6,4 @@
 * Migrate bank functionality into the script system
 * Migrate some hard-coded equipment functionality into the script system
 * Investigate using commonjs to "require" engine APIs
+* Use Javascript promises to simplify the dialog system
