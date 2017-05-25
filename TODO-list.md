@@ -3,3 +3,6 @@
 * Check animation system - it could be delaying players longer than it should. Also check the "walkable" logic
 * Fix ` Tried to load var_player 3484 which does not exist!` errors on login
 * Rewrite `toolbelt.js` to avoid long functions
+* Migrate bank functionality into the script system
+* Migrate some hard-coded equipment functionality into the script system
+* Investigate using commonjs to "require" engine APIs
