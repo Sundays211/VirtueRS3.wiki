@@ -4,7 +4,7 @@ The new modular script system uses CommonJS to explicitly require other scripts,
 A module is a set of related scripts which are contained within the same folder (and possibly its subfolders). All modules are defined in the `global-bootstrap.js` file in the top `scripts` directory, which the game engine uses to determine which scripts to load/reload. 
 
 ### Creating new modules
-To create a new module, you need to make an `index.js` file in a folder which contains an `init` method (see any existing module for an example of how to do this). You then need to register the module by adding its folder name to the `getAllModules()` function in `global-bootstrap.js`.
+To create a new module, you need to make a `bootstrap.js` file in a folder which returns a function (see any existing module for an example of how to do this). You then need to register the module by adding its folder name to the `getAllModules()` function in `global-bootstrap.js`.
 
 ### Loading & reloading modules
 Modules are automatically loaded when the server starts, as long as they have been registered in the `getAllModules()` function. You can use the `scripts` command in-game (so long as you have an admin account) to refresh all scripts without needing to restart the server. Alternatively, you can use `reload <module_name>` (e.g. `reload skill/herblore`) to reload a particular module only.
