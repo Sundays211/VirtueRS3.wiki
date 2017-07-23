@@ -13,3 +13,4 @@
 * Separate ScriptAPI into different APIs
 * Caching for tiles/coords (eg `CoordGrid.create()` which only instantiates a new CoordGrid if one doesn't already exist)
 * Remove the old `TemporaryLocations` code
+* Add support for different movement speeds (crawl, run) for NPCs
