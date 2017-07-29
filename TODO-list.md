@@ -15,4 +15,5 @@
 * Remove the old `TemporaryLocations` code
 * Add support for different movement speeds (crawl, run) for NPCs
 * Fix diagonal clipping (often, players & NPCs can walk diagonally through the edges of walls)
-* Stop cascading map loads (after fixing the movement & clipping system, it looks like cascading map loads has popped up again...)
+* ~Stop cascading map loads (after fixing the movement & clipping system, it looks like cascading map loads has popped up again...)~
+* Allow parsing of object spawns
