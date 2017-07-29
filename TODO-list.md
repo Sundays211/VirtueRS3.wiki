@@ -17,3 +17,4 @@
 * Fix diagonal clipping (often, players & NPCs can walk diagonally through the edges of walls)
 * ~Stop cascading map loads (after fixing the movement & clipping system, it looks like cascading map loads has popped up again...)~
 * Allow parsing of object spawns
+* Support for NPCs with larger roam ranges (e.g. penguins, implings)
